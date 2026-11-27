@@ -3,7 +3,7 @@ window.VIDEO = {
  "escenas": [
   {
    "nombre": "Sofía, un año después",
-   "html": "<div class=\"c-fondo\"></div><span class=\"c-puntos\" style=\"left:60px;top:40px;width:270px;height:120px\"></span>\n          <div class=\"c-panel entra\" data-en=\"+0.5\" style=\"left:70px;top:190px;width:860px;height:700px;background-image:url(../storyboard_1_sala_de_profesores/img/v1_aula.png);background-position:35% 50%\"></div>\n          <div class=\"c-panel entra\" data-en=\"g2\" style=\"left:990px;top:190px;width:860px;height:700px;background-image:url(../storyboard_4_cierre/img/v1_sala.png);background-position:70% 50%\"></div>\n          <p class=\"c-chip entra\" data-en=\"+1.1\" style=\"left:690px;top:56px\">Un año después</p>",
+   "html": "<div class=\"c-fondo\"></div><span class=\"c-puntos\" style=\"left:60px;top:40px;width:270px;height:120px\"></span>\n          <div class=\"c-panel entra\" data-en=\"+0.5\" style=\"left:70px;top:130px;width:860px;height:800px;background-image:url(../storyboard_1_sala_de_profesores/img/v1_aula.png);background-position:35% 50%\"></div>\n          <div class=\"c-panel entra\" data-en=\"g2\" style=\"left:990px;top:130px;width:860px;height:800px;background-image:url(../storyboard_4_cierre/img/v1_sala.png);background-position:70% 50%\"></div>",
    "lineas": [
     {
      "id": "g1",
@@ -19,7 +19,7 @@ window.VIDEO = {
   },
   {
    "nombre": "Kevin y la fecha en la agenda",
-   "html": "<img class=\"fondo plano\" src=\"../storyboard_4_cierre/img/v2_kevin.png\" alt=\"En el aula, Kevin muestra su documento con una sonrisa. Su docente señala en la agenda una fecha marcada en rojo.\"><p class=\"c-chip entra\" data-en=\"g4\" style=\"left:800px;top:44px\">Fase IV</p>",
+   "html": "<img class=\"fondo plano\" src=\"../storyboard_4_cierre/img/v2_kevin.png\" alt=\"En el aula, Kevin muestra su documento con una sonrisa. Su docente señala en la agenda una fecha marcada en rojo.\">",
    "cam": {
     "de": [
      1.03,
@@ -47,7 +47,7 @@ window.VIDEO = {
   },
   {
    "nombre": "Don Jorge vuelve a Migración",
-   "html": "<img class=\"fondo plano\" src=\"../storyboard_4_cierre/img/v3_jorge.png\" alt=\"En la plataforma de servicios, don Jorge sostiene una hoja con una lista de pasos y señala uno de los últimos, seguro de sí mismo.\"><p class=\"c-chip entra\" data-en=\"g5+2\" style=\"left:1180px;top:60px\">Paso 7 de 9</p>",
+   "html": "<img class=\"fondo plano\" src=\"../storyboard_4_cierre/img/v3_jorge.png\" alt=\"En la plataforma de servicios, don Jorge sostiene una hoja con una lista de pasos y señala uno de los últimos, seguro de sí mismo.\">",
    "cam": {
     "de": [
      1.02,

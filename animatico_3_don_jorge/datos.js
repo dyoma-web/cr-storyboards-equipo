@@ -3,7 +3,7 @@ window.VIDEO = {
  "escenas": [
   {
    "nombre": "La nota de la escuela",
-   "html": "<img class=\"fondo plano\" src=\"../storyboard_3_don_jorge/img/v1_amanecer.png\" alt=\"Amanecer. Don Jorge, con ropa de trabajo y una mochila al hombro, lee despacio una nota siguiendo las líneas con el dedo.\"><p class=\"c-chip entra\" data-en=\"g2+1.2\" style=\"left:90px;top:330px\">Reunión informativa</p>",
+   "html": "<img class=\"fondo plano\" src=\"../storyboard_3_don_jorge/img/v1_amanecer.png\" alt=\"Amanecer. Don Jorge, con ropa de trabajo y una mochila al hombro, lee despacio una nota siguiendo las líneas con el dedo.\">",
    "cam": {
     "de": [
      1.03,

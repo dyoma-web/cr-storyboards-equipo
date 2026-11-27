@@ -3,7 +3,7 @@ window.VIDEO = {
  "escenas": [
   {
    "nombre": "Sofía en la pizarra",
-   "html": "<img class=\"fondo plano\" src=\"../storyboard_1_sala_de_profesores/img/v1_aula.png\" alt=\"Aula de sétimo por la mañana. Sofía resuelve un problema en la pizarra y la docente de matemáticas la mira sonriendo.\">",
+   "html": "<img class=\"fondo plano\" src=\"../storyboard_1_sala_de_profesores/img/v1_aula.png\" alt=\"Aula de séptimo por la mañana. Sofía resuelve un problema en la pizarra y la docente de matemáticas la mira sonriendo.\">",
    "cam": {
     "de": [
      1.03,
